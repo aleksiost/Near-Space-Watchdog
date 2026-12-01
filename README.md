@@ -34,3 +34,5 @@ Sovellus käyttää oletuksena NASA:n julkista `DEMO_KEY`-avainta (rajoitus: 30 
 * Lue [projektin palautus.](docs/04-palautus.md).
 
 * Katso [projektissa toteutetun verkkosivun index.html.](near-space-watchdog/index.html).
+
+* Lue [projektin jatkokehityksen toimintasuunnitelmasta.](docs/05-toimintasuunnitelma.md).
